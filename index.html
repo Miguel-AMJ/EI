@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoShow - Site de Carros</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">AutoShow</p>
+      <h1>Encontre seu próximo carro com estilo</h1>
+      <p>Seleção de veículos modernos, clássicos e prontos para qualquer aventura urbana.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#catalogo">Ver carros</a>
+        <a class="button secondary" href="#contato">Fale conosco</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="intro" id="catalogo">
+      <div class="container">
+        <h2>Catálogo de carros</h2>
+        <p>Use o filtro abaixo para explorar modelos por tipo e preço.</p>
+        <div class="filter-row">
+          <input type="text" id="searchInput" placeholder="Buscar por marca ou modelo" />
+          <select id="categorySelect">
+            <option value="all">Todos os tipos</option>
+            <option value="sedan">Sedan</option>
+            <option value="suv">SUV</option>
+            <option value="esportivo">Esportivo</option>
+            <option value="hatch">Hatch</option>
+          </select>
+        </div>
+      </div>
+    </section>
+    <section class="grid-section">
+      <div class="container" id="carGrid"></div>
+    </section>
+    <section class="highlights">
+      <div class="container features">
+        <article>
+          <h3>Financiamento personalizado</h3>
+          <p>Planos sob medida para tornar a compra ainda mais fácil.</p>
+        </article>
+        <article>
+          <h3>Test drive gratuito</h3>
+          <p>Agende um test drive e sinta o carro antes de fechar negócio.</p>
+        </article>
+        <article>
+          <h3>Suporte especializado</h3>
+          <p>Equipe pronta para ajudar na escolha do modelo ideal.</p>
+        </article>
+      </div>
+    </section>
+    <section class="contact" id="contato">
+      <div class="container contact-card">
+        <h2>Vamos conversar?</h2>
+        <p>Preencha o formulário e nossa equipe entra em contato.</p>
+        <form>
+          <div class="form-grid">
+            <input type="text" placeholder="Nome" required />
+            <input type="email" placeholder="Email" required />
+          </div>
+          <textarea placeholder="Mensagem" rows="5" required></textarea>
+          <button type="submit" class="button primary">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 AutoShow. Tudo sobre automóveis em um só lugar.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
